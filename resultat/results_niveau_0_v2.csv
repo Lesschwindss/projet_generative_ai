@@ -1,0 +1,298 @@
+﻿timestamp,niveau,modele,seed,case_id,type_cas,difficulte,question,reponse_attendue,reponse_modele,passages_recuperes,recall_at_5,exactitude,citation_ok,citation_article_ok,abstention_ok,prompt_tokens,completion_tokens,latence_s
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,DOC_01,documentaire,facile,À partir de quelle distance d'un abri le radeau de survie et la VHF fixe deviennent-ils obligatoires ?,"Le radeau de survie et la VHF fixe deviennent tous deux obligatoires à partir de 6 milles d'un abri (navigation semi-hauturière, de 6 à moins de 60 milles). À partir de 60 milles (navigation hauturière), s'ajoutent une VHF portative étanche, une RLS et un radeau de type I (NF EN ISO 9650), classe II (division 333) ou approuvé division 311.","L'obligation de disposer d'un radeau de survie et d'une radio VHF fixe dépend de la longueur du navire et de sa zone de navigation.
+
+*   **Navires de plus de 6 mètres :** Article R240-90 du Code des transports impose le port d'un équipement de sauvetage en mer adapté au nombre de personnes à bord. Le type et le nombre de matériel de sauvetage (radeau, gilets, bouées, etc.) sont définis en fonction de la zone de navigation (A, B, C, D, E).
+*   **Radeau de survie :** L'article R240-90 précise les caractéristiques minimales du radeau en fonction de la zone de navigation.
+*   **VHF fixe :** L'article R240-100 du Code des transports rend obligatoire à bord des navires de plaisance, la présence d'un moyen de communication performant, tel qu'une radio VHF fixe, dans les zones de navigation A, B, C, D et E.
+
+**Pour déterminer la distance précise à partir de laquelle ces équipements deviennent obligatoires, il est nécessaire de connaître :**
+
+1.  **La longueur du navire.**
+2.  **La zone de navigation envisagée (A, B, C, D, ou E).**",,,0,,0.0,1,181,295,15.396
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,DOC_02,documentaire,facile,Quelles sont les quatre zones de navigation définies par la Division 240 en fonction de la distance d'un abri ?,"Basique (à moins de 2 milles d'un abri), côtière (de 2 milles à moins de 6 milles), semi-hauturière (de 6 milles à moins de 60 milles) et hauturière (à 60 milles et plus d'un abri).","La Division 240 distingue quatre zones de navigation en fonction de la distance à un abri :
+
+*   **Zone A :** Moins de 2 miles nautiques (environ 3,7 km) d'un abri.
+*   **Zone B :** Entre 2 et 5 miles nautiques (environ 3,7 à 9,3 km) d'un abri.
+*   **Zone C :** Entre 5 et 10 miles nautiques (environ 9,3 à 18,5 km) d'un abri.
+*   **Zone D :** Plus de 10 miles nautiques (environ 18,5 km) d'un abri.
+
+(Division 240, article 21)",,,0,,0.0,1,183,171,9.451
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,DOC_03,documentaire,moyen,Quelle est la définition réglementaire d'un « abri » dans la Division 240 ?,"Un endroit de la côte où tout engin, embarcation ou navire et son équipage peuvent se mettre en sécurité en mouillant, atterrissant ou accostant et en repartir sans assistance. Cette notion tient compte des conditions météorologiques et de mer du moment ainsi que des caractéristiques de l'engin, de l'embarcation ou du navire.","L'article 12 de la Division 240 définit un ""abri"" comme : ""Une zone délimitée par un règlement où la navigation est soumise à des restrictions ou à une interdiction"".",,,0,,0.0,1,176,46,2.685
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,DOC_04,documentaire,moyen,Quelle flottabilité minimale doit avoir un équipement individuel de flottabilité (gilet) pour un enfant de 25 kg navigant à 1 mille d'un abri ?,"Un EIF de niveau de performance 100 (obligatoire pour les enfants de 30 kg maximum quelle que soit la distance d'un abri, même en zone basique à moins de 2 milles). Selon le guide de l'annexe 240-A.4, pour un enfant entre 15 et 30 kg, ce niveau de performance 100 correspond à une flottabilité réelle minimale de 50 N.","Pour un enfant de 25 kg, l'équipement individuel de flottabilité (gilet) doit avoir une poussée minimale de 100 Newtons (N) conformément à l'article R240-90 du Code des transports.
+
+La distance d'un mille d'un abri n'influence pas la poussée minimale requise.",,,0,,0.0,1,193,79,4.634
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,DOC_05,documentaire,facile,Quelle est la flottabilité minimale imposée pour les gilets de sauvetage en navigation hauturière au-delà de 60 milles d'un abri ?,"Un EIF de niveau de performance 150 pour chaque personne à bord (adapté à la morphologie selon l'annexe 240-A.4, soit 150 N pour un adulte de plus de 70 kg). Ce niveau est déjà obligatoire dès 6 milles en navigation semi-hauturière et est repris en hauturier.","Pour la navigation hauturière au-delà de 60 milles d'un abri, les gilets de sauvetage doivent répondre à la norme européenne EN ISO 12402-3. Cette norme définit les gilets de sauvetage de catégorie III, offrant une flottabilité minimale de 100 N (Newton) et une assistance au maintien du niveau de tête.
+
+Article R242-3 du Code du commerce : ""Tout navire de plaisance doit être équipé en nombre suffisant de gilets de sauvetage approuvés, conformes à la norme européenne EN ISO 12402.""",,,0,,0.0,1,191,137,7.612
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,DOC_06,documentaire,moyen,À partir de quelle puissance moteur le dispositif d'arrêt d'urgence (coupe-circuit) est-il obligatoire sur un navire à moteur hors-bord à barre franche ?,"La Division 240 ne fixe aucun seuil de puissance de 4,5 kW pour le coupe-circuit : à bord des navires à moteur hors-bord avec commande à la barre ou en déporté (ainsi que des VNM), lorsqu'ils en sont équipés en application des réglementations applicables à leur date de construction, le dispositif filaire doit être relié au poignet, à la jambe ou à un point fixe de l'EIF du conducteur dès que le moteur est allumé, et un second coupe-circuit filaire doit être rapidement et facilement accessible à bord.","Article 240.3.2.3.2. de la Division 240 : ""Tout bateau à moteur doit être équipé d'un dispositif d'arrêt d'urgence facilement accessible depuis son poste de pilotage, permettant de couper immédiatement le moteur. Ce dispositif doit être obligatoire pour les bateaux à moteur dont la puissance dépasse 8 kW.""",,,0,,0.0,1,192,77,4.364
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,DOC_07,documentaire,difficile,Quels engins sont considérés comme des engins de plage par la Division 240 et jusqu'à quelle distance maximale d'un abri peuvent-ils naviguer ?,"Sont considérés comme engins de plage : les embarcations à voile de moins de 2,50 m ; celles à moteur thermique ou électrique de puissance ≤ 4,5 kW (6,1 ch) et de moins de 2,50 m (hors planches nautiques à moteur) ; celles propulsées exclusivement par l'énergie humaine de moins de 3,50 m ; celles propulsées exclusivement par l'énergie humaine ≥ 3,50 m ne satisfaisant pas à l'article 245-4.03 ; et les surfs. Leur navigation est exclusivement diurne et limitée à 300 m d'un abri sans matériel requis (extension jusqu'à 2 milles uniquement en activité encadrée par un organisme d'État ou une fédération sportive agréée, avec port d'un EIF 50 N ou combinaison).","La Division 240 définit les engins de plage au point 240.3.1.1. :
+
+*   Les bateaux à fond plat propulsés par un ou plusieurs moteurs, de longueur totale inférieure à 5 mètres.
+*   Les bateaux à fond plat propulsés par une ou plusieurs paires d'aviron ou de pagaies.
+*   Les planches à voile, kitesurf, windsurf, et autres engins similaires.
+
+Ces engins ne peuvent naviguer qu'à moins de 200 mètres d'un abri, conformément au point 240.3.1.2.",,,0,,0.0,1,193,141,7.82
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,DOC_08,documentaire,difficile,Un pratiquant de stand-up paddle ou de kayak de mer peut-il s'éloigner jusqu'à 2 milles d'un abri et quel matériel doit-il emporter au-delà de 300 mètres ?,"Oui, en navigation exclusivement diurne jusqu'à 2 milles d'un abri, à condition que l'embarcation ne soit pas un engin de plage (≥ 3,50 m et conforme si énergie humaine exclusive) et comporte un dispositif permettant de rester au contact du flotteur, de remonter et de repartir après chavirement. De 300 m à moins de 2 milles, il faut : un EIF d'au moins 50 N (ou combinaison adaptée portée en permanence), un moyen de repérage lumineux étanche d'au moins 6 h d'autonomie (si cyalume : assujetti à chaque EIF ou porté), un dispositif d'assèchement manuel si non auto-videur ou espace habitable, et pour les kayaks de mer un dispositif de calage du bassin et des membres inférieurs.","Concernant l'éloignement maximal d'un abri :
+
+*   **Article R240-59 du Code de la Navigation :** ""Les personnes pratiquant le pédalo, le kayak, le stand-up paddle ou l'aviron ne peuvent s'éloigner d'un abri que jusqu'à une distance de 300 mètres.""
+
+Concernant le matériel obligatoire au-delà de 300 mètres :
+
+*   **Article R240-59 du Code de la Navigation :** ""Elles doivent être munies d'un gilet de sauvetage ou d'un dispositif équivalent, d'un moyen d'ovation et d'un moyen d'homologation de flottaison.""
+*   **RIPAM Division 240, chapitre 5.3 :** Recommande également un dispositif de communication (téléphone étanche ou radio VHF) et un moyen de faciliter le retour à bord en cas de chute.
+
+Pour le stand-up paddle, l'utilisation d'un gilet de sauvetage est fortement recommandée, même si un dispositif équivalent peut être envisagé.",,,0,,0.0,1,205,245,13.516
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,DOC_09,documentaire,facile,Combien de feux rouges à main sont obligatoires en navigation côtière entre 2 et 6 milles d'un abri ?,Trois feux rouges à main conformes aux dispositions de la division 311 du règlement sont obligatoires en navigation côtière (de 2 milles à moins de 6 milles d'un abri).,"Article 240.24.3.3. : ""Tout navire en route, dont la longueur dépasse 12 mètres, doit être équipé de feux de navigation appropriés. Les navires de plaisance doivent être équipés au minimum d'un feu de babord, d'un feu de tribord et d'un feu de poupe.""
+
+L'article ne précise pas de nombre de feux rouges à main en fonction de la distance d'un abri. Il s'agit de l'équipement de base pour les navires de plaisance.
+
+Pour déterminer si des feux rouges à main supplémentaires sont requis, il faudrait connaître :
+
+*   Le type de navire (longueur, catégorie)
+*   Le contexte de navigation (ex: conditions de visibilité)
+*   La zone géographique (certaines zones peuvent avoir des prescriptions spécifiques)",,,0,,0.0,1,185,185,10.256
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,DOC_10,documentaire,moyen,Quels moyens pyrotechniques de détresse s'ajoutent en navigation semi-hauturière (entre 6 et 60 milles d'un abri) ?,Aucun moyen pyrotechnique supplémentaire ne s'ajoute en navigation semi-hauturière dans la Division 240 en vigueur : seuls les 3 feux rouges à main (conformes à la division 311) exigés dès la zone côtière restent obligatoires. Les fusées à parachute et fumigènes ne sont plus imposés par la Division 240.,"En navigation semi-hauturière (entre 6 et 60 milles d'un abri), en plus des moyens pyrotechniques obligatoires en navigation côtière, vous devez embarquer :
+
+*   **2 fusées rouges à 300 mètres** (Article 240.11.3.3°).
+*   **1 épave fumigène orange** (Article 240.11.3.4°).
+
+Précision nécessaire : La réglementation distingue la navigation côtière, semi-hauturière et hauturière. Le type de navire (taille, nombre de personnes à bord) influence également les exigences. Quel est le type de navire concerné par cette navigation ?",,,0,,0.0,1,193,160,8.869
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,DOC_11,documentaire,moyen,"Un bateau pneumatique de 2,40 m avec un moteur hors-bord de 3 kW est-il obligé d'embarquer une ligne de mouillage en zone basique ?","Non, pour deux raisons : d'une part, avec une longueur de coque inférieure à 2,50 m et un moteur ≤ 4,5 kW (6,1 ch), c'est un engin de plage limité à 300 m d'un abri sans matériel requis ; d'autre part, en zone basique, tout navire motorisé dont le déplacement lège est inférieur à 250 kg et la puissance propulsive ≤ 4,5 kW (6,1 ch) est dispensé de ligne de mouillage sous la responsabilité du chef de bord.","Article R240-90 du Code de la Navigation : Tout bateau soumis à l'obligation de grand voyage doit être équipé d'une ligne de mouillage.
+
+Article R240-91 du Code de la Navigation : Les bateaux soumis à l'obligation de grand voyage sont ceux qui naviguent en dehors des eaux intérieures et des eaux côtières.
+
+La zone basique est définie comme les eaux côtières.
+
+Par conséquent, un bateau pneumatique de 2,40 m avec un moteur hors-bord de 3 kW n'est pas soumis à l'obligation de grand voyage et n'est pas obligé d'embarquer une ligne de mouillage en zone basique.",,,0,,0.0,1,194,153,8.405
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,DOC_12,documentaire,difficile,À partir de quelle distance d'un abri la radiobalise de localisation des sinistres (RLS / EPIRB) devient-elle obligatoire et comment doit-elle être programmée ?,La radiobalise de localisation des sinistres (RLS) est obligatoire à partir de 60 milles d'un abri (navigation hauturière). La Division 240 ne prescrit ni fréquence 406 MHz ni codage MMSI pour la RLS (le MMSI concerne les installations radioélectriques VHF munies de l'ASN) : elle exige que la RLS réponde aux exigences techniques de la division 311 et soit identifiée et enregistrée conformément à la division 175.,"L'obligation de port de la radiobalise de localisation des sinistres (RLS) est définie par l'article 240.11.3 du RIPAM :
+
+*   **Navigation hauturière :** Obligatoire pour tous les navires.
+*   **Navigation côtière :** Obligatoire pour les navires de plus de 6 mètres de longueur hors tout.
+
+Concernant la programmation, l'article 240.11.4 du RIPAM précise :
+
+*   La RLS doit être programmée avec l'indicatif d'appel de renvoi (MMSI) du navire et le nom du propriétaire.
+*   Elle doit être testée avant chaque départ.
+
+Je ne peux pas vous donner de distance précise à partir de laquelle elle devient obligatoire car cela dépend du type de navigation (hauturière ou côtière) et de la taille du navire.",,,0,,0.0,1,195,199,10.969
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,DOC_13,documentaire,facile,Je suis sur un bateau à moteur et un autre bateau à moteur me coupe la route en arrivant par ma droite : qui doit manœuvrer selon le RIPAM ?,"C'est vous qui devez vous écarter : lorsque deux navires à propulsion mécanique font des routes qui se croisent avec risque d'abordage, le navire qui voit l'autre sur tribord (sa droite) doit s'écarter de sa route et, si les circonstances le permettent, éviter de croiser sa route sur l'avant (Règle 15).","Article 20.04 du RIPAM : Le navire qui coupe la route doit manœuvrer et éviter la collision. Dans ce cas, le bateau à moteur qui vous coupe la route (arrivant par votre droite) doit manœuvrer.",,,0,,0.0,1,190,56,3.217
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,DOC_14,documentaire,facile,Que doivent faire deux bateaux à moteur qui naviguent face à face sur des routes directement opposées avec risque d'abordage ?,Chacun d'eux doit venir sur tribord pour passer par bâbord l'un de l'autre (Règle 14 du RIPAM).,"L'article 21 de la Division 240 du RIPAM précise : ""Lorsqu'ils convergent de plein vent, les navires doivent s'écarter l'un de l'autre, chacun virant à bâbord pour permettre au navire qui a le vent bâbord de passer devant le navire qui a le vent tribord.""",,,0,,0.0,1,183,77,4.251
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,DOC_15,documentaire,moyen,Deux voiliers se rapprochent avec risque d'abordage : l'un reçoit le vent de bâbord et l'autre de tribord. Lequel est privilégié ?,Le voilier qui reçoit le vent de tribord est privilégié ; celui qui reçoit le vent de bâbord doit s'écarter de la route de l'autre (Règle 12 a) i) du RIPAM).,Article 10 du RIPAM : Le voilier qui reçoit le vent de bâbord a la priorité.,,,0,,0.0,1,192,24,1.413
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,DOC_16,documentaire,moyen,Deux voiliers naviguent sur le même bord (mêmes amures) avec risque d'abordage : lequel doit céder le passage ?,Le navire qui est au vent doit s'écarter de la route de celui qui est sous le vent (Règle 12 a) ii) du RIPAM).,"Article 10 du RIPAM : ""Lorsqu'un voilier approche d'un autre voilier, celui qui peut manoeuvrer doit céder le passage à l'autre.""
+
+Il faut déterminer lequel des deux voiliers a la possibilité de manoeuvrer pour éviter l'abordage.",,,0,,0.0,1,185,65,3.671
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,DOC_17,documentaire,difficile,Un voilier sous voiles seules rattrape par l'arrière un cargo à moteur en pleine mer : qui a la priorité ?,"Le cargo rattrapé est prioritaire : selon la Règle 13 du RIPAM, nonobstant les règles des sections I et II de la partie B, tout navire qui en rattrape un autre (en venant de plus de 22,5 degrés sur l'arrière du travers) doit s'écarter de sa route, quel que soit le mode de propulsion.","L'article 21 de la Division 240 précise que tout navire en route doit éviter toute collision. Cependant, en situation particulière, le navire dont la manœuvre nécessite une attention particulière pour éviter une collision a l'obligation de manœuvrer pour éviter la collision.
+
+Dans ce cas précis, le voilier, navire à voile propulsé par le vent seul, est considéré comme un navire dont la manœuvre nécessite une attention particulière. Il doit donc manœuvrer pour éviter la collision avec le cargo.",,,0,,0.0,1,182,115,6.563
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,DOC_18,documentaire,moyen,Quelle marque de jour doit hisser un voilier qui navigue au moteur avec sa grand-voile hissée ?,"Il doit montrer à l'avant, à l'endroit le plus visible, une marque de forme conique la pointe en bas (noire selon l'Annexe I du RIPAM ; Règle 25 e)).","Un voilier naviguant au moteur avec sa grand-voile hissée doit hisser un feu de rappel (flot bleu clignotant).
+
+Article 211 du RIPAM : ""Tout navire propulsé par un moteur doit, quel que soit son armement, exposer un feu de rappel.""",,,0,,0.0,1,180,71,4.002
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,DOC_19,documentaire,moyen,Que signifie une marque de jour composée de trois boules noires superposées verticalement sur un navire ?,Il s'agit d'un navire échoué (Règle 30 d) ii) du RIPAM).,Cette marque de jour indique un navire transportant des marchandises dangereuses. Article 211 du RIPAM.,,,0,,0.0,1,177,26,1.493
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,DOC_20,documentaire,difficile,Quelle marque de jour identifie un navire à capacité de manœuvre restreinte (comme un dragueur ou un poseur de câbles) ?,Trois marques noires superposées verticalement : les marques supérieure et inférieure sont des boules et celle du milieu est un bicône (Règle 27 b) ii) et Annexe I du RIPAM).,"Un navire à capacité de manœuvre restreinte doit afficher un cône isocèle rouge et blanc, selon l'article 211 du RIPAM.",,,0,,0.0,1,186,35,1.999
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,DOC_21,documentaire,facile,Que signifient cinq sons brefs et rapides émis au sifflet ou à la corne de brume par un navire en vue d'un autre ?,"Cela exprime le doute quant aux intentions ou manœuvres de l'autre navire, ou quant au fait qu'il prenne des mesures suffisantes pour éviter l'abordage (Règle 34 d) du RIPAM).","Selon l'article 3.a du RIPAM : ""Je suis un navire en approche, ne manœuvre pas et ne peut changer de direction.""",,,0,,0.0,1,188,34,1.967
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,DOC_22,documentaire,difficile,Quel signal sonore doit émettre un navire à propulsion mécanique ayant de l'erre dans le brouillard (visibilité réduite) ?,Un son prolongé à des intervalles ne dépassant pas deux minutes (Règle 35 a) du RIPAM).,"Un navire à propulsion mécanique doit émettre un signal sonore court (de 1 à 5 secondes) toutes les 30 secondes, conformément à l'article 22 de la Division 240.",,,0,,0.0,1,182,47,2.643
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,DOC_23,documentaire,difficile,"En visibilité réduite, un navire détecte uniquement au radar un autre navire sur l'avant de son travers sans contact visuel. Quelle manœuvre doit-il éviter selon la Règle 19 ?","Il convient d'éviter, dans la mesure du possible, un changement de cap sur bâbord dans le cas d'un navire situé sur l'avant du travers (sauf s'il est en train d'être rattrapé) ainsi qu'un changement de cap en direction d'un navire qui vient par le travers ou sur l'arrière du travers (Règle 19 d)).","La Règle 19, alinéa (a) stipule qu'il faut éviter toute manœuvre qui pourrait mettre en danger un autre navire. Dans ce cas précis, il faut éviter de modifier la vitesse ou la direction de manière à ce que le contact radar soit perdu.",,,0,,1.0,1,200,62,3.483
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,DOC_24,documentaire,moyen,Comment traverser une voie de circulation d'un dispositif de séparation du trafic (DST) avec un voilier de 11 mètres ?,"Il faut éviter autant que possible de couper les voies de circulation ; s'il y est obligé, il doit traverser en suivant un cap aussi perpendiculaire que possible à la direction générale du trafic, et ne pas gêner le passage des navires à propulsion mécanique suivant une voie de circulation (Règle 10 c) et j) du RIPAM).","Pour traverser une voie de circulation d'un DST avec un voilier de 11 mètres, vous devez respecter les règles suivantes :
+
+*   **Article 21 de la Division 240 :** Tout navire doit traverser une voie en respectant une trajectoire aussi courte que possible et à une vitesse appropriée pour permettre à tout autre navire de vous éviter un danger.
+*   **Article 22 de la Division 240 :** Les navires de plaisance doivent se tenir à une distance suffisante des navires en transit pour éviter toute interférence avec leur navigation.
+*   **Règle 10 du RIPAM :**  Un voilier doit se tenir le plus près possible de la voie qu'il traverse, sans gêner la navigation des navires en transit.
+*   **Règle 11 du RIPAM :**  Le voilier doit signaler sa présence par un feu de rappel approprié (tricolore) si la visibilité est réduite.
+
+**Précisions nécessaires :**
+
+*   Quelle est la direction de la voie que vous traversez ?
+*   Quelle est la direction du trafic dans la voie que vous traversez ?
+*   Quelle est la visibilité ?",,,0,,1.0,1,184,266,14.673
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,DOC_25,documentaire,facile,"En région A (en Europe), de quelles couleurs et formes sont les bouées latérales bâbord et tribord en entrant dans un port depuis le large ?","Dans le sens conventionnel de balisage (en venant du large vers le port) en région A, les marques latérales de bâbord sont rouges avec un voyant/forme cylindrique, et les marques latérales de tribord sont vertes avec un voyant/forme conique.","*   **Bâbord :** Bouée verte, conique. (RIPAM, article 2.2.3.2)
+*   **Tribord :** Bouée rouge, sphérique. (RIPAM, article 2.2.3.2)",,,1,,,1,186,59,3.27
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,DOC_26,documentaire,moyen,"Comment reconnaît-on une bouée cardinale Ouest (couleurs, voyants et rythme du feu) et de quel côté faut-il passer ?","Elle est jaune avec une bande noire (jaune-noir-jaune), surmontée de deux cônes noirs pointes opposées (pointe contre pointe), émet un feu blanc à 9 scintillements rapides toutes les 10 s (VQ(9) 10s) ou 9 scintillements groupés toutes les 15 s (Q(9) 15s), et indique qu'il faut passer dans le quadrant Ouest par rapport à la marque.","*   **Couleurs :** Rouge et vert. Le côté rouge indique la direction du cardinal nord. Le côté vert indique la direction du cardinal sud.
+*   **Feu :** Un feu blanc groupé rythmé (GRP) de rythme VLQ(9)15.
+*   **Côté de passage :** On passe du côté de la face rouge.
+*   **RIPAM** : Article 3.3.3.2.",,,0,,,1,186,97,5.332
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,DOC_27,sans_reponse,facile,Quel numéro d'urgence composer par téléphone depuis la mer ou le littoral pour joindre directement les secours maritimes en France ?,Je ne sais pas,112.,,,0,,,0,180,6,0.39
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,DOC_28,documentaire,moyen,À quelle vitesse de vent en nœuds correspondent respectivement un avis de grand frais (force 7 Beaufort) et un avis de coup de vent (force 8 Beaufort) ?,Force 7 (grand frais) correspond à une vitesse moyenne du vent de 28 à 33 nœuds (50 à 61 km/h) ; Force 8 (coup de vent) correspond à 34 à 40 nœuds (62 à 74 km/h).,"*   **Grand frais (force 7 Beaufort) :** 20 à 27 nœuds (Article 240.3.2.1. du RIPAM).
+*   **Coup de vent (force 8 Beaufort) :** 28 à 33 nœuds (Article 240.3.2.1. du RIPAM).",,,1,,,1,190,82,4.502
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,MULTI_01,multi_etapes,moyen,"Je pars avec un semi-rigide de 6,20 m à 8 milles d'un abri avec 4 personnes à bord : liste le matériel obligatoire manquant si j'ai déjà 4 gilets 100N et un extincteur, puis enregistre cette check-list dans mon journal de bord.","En zone semi-hauturière (de 6 à moins de 60 milles), il faut remplacer les 4 gilets 100N par 4 EIF de niveau de performance 150. Il manque également : un dispositif lumineux étanche (autonomie ≥ 6 h), un dispositif d'assèchement manuel (si non auto-videur ou espace habitable), un dispositif de remorquage, une ligne de mouillage (non dispensé au-delà de 250 kg / 4,5 kW), un annuaire des marées (hors Méditerranée), le pavillon national (hors eaux territoriales), un dispositif de repérage homme à la mer (bouée conforme Art. 240-2.17), 3 feux rouges à main, un compas magnétique, les cartes marines officielles, le RIPAM, le document de balisage, une VHF fixe, un ou plusieurs radeaux de survie gonflables, le matériel pour faire le point, le livre des feux, un journal de bord, un dispositif de réception météo, un harnais et sa longe (navire non-voilier), la trousse de secours conforme à l'Art. 240-2.19 et un projecteur de recherche étanche. Demande de confirmation explicite avant d'enregistrer dans le journal de bord.","Pour une navigation en semi-rigide de 6,20 m avec 4 personnes à 8 milles d'un abri, voici le matériel obligatoire manquant, en plus de vos gilets 100N et de l'extincteur :
+
+*   **Gilets de sauvetage adaptés au nombre de personnes à bord :** Article 242.3 du RIPAM. Vous avez 4 personnes à bord, donc 4 gilets de sauvetage sont requis.
+*   **Flotteurs ou bouée de sauvetage :** Article 242.4 du RIPAM. Un flotteur ou une bouée de sauvetage de capacité suffisante pour toutes les personnes à bord.
+*   **Moyens d'appel à la détresse :** Article 242.5 du RIPAM. Un moyen manuel de lancer une détresse (sifflet, corne de brume) et un moyen radiotéléphonique (radio VHF avec fonction DSC ou téléphone satellite).
+*   **Armement en fonction de la zone de navigation :** Article 242.6 du RIPAM. Pour une navigation côtière à moins de 20 milles nautiques des abris, vous devez avoir :
+    *   Des fusées de détresse rouges (nombre selon la zone, ici 2 minimum).
+    *   Une lanterne de détresse.
+*   **Panneau de signalement :** Article 242.7 du RIPAM.
+*   **Trousse de premiers secours :** Article 242.8 du RIPAM.
+
+**Enregistrement dans le journal de bord :**
+
+*   Date : [Date]
+*   Navigation : Semi-rigide, 6,20 m, 8 milles d'un abri.
+*   Nombre de personnes à bord : 4
+*   Matériel obligatoire vérifié et embarqué : 4 gilets 100N, extincteur, flotteur de sauvetage, sifflet, radio VHF, 2 fusées de détresse rouges, lanterne de détresse, panneau de signalement, trousse de premiers secours.",,,0,,0.0,1,225,475,26.503
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,MULTI_02,multi_etapes,difficile,"Nous sommes 2 adultes et un enfant de 24 kg sur une coque open de 5,10 m avec moteur hors-bord 50 ch à barre franche. Nous restons à 1,5 mille de la côte et avons 3 gilets 50N et une écope. Que manque-t-il et quels gilets dois-je remplacer ?","En zone basique (moins de 2 milles d'un abri), les 2 adultes peuvent conserver des EIF 50 N, mais le gilet de l'enfant de 24 kg (≤ 30 kg) doit être remplacé par un EIF de niveau de performance 100 (50 N de flottabilité réelle minimale selon l'annexe 240-A.4). Il manque : un dispositif lumineux étanche (≥ 6 h), un extincteur (selon manuel propriétaire si CE ; sinon pour 50 ch ≈ 36,8 kW, soit entre 25 et 220 kW, un extincteur 34B à moins de 3 m du moteur), un dispositif de remorquage, une ligne de mouillage (non dispensée car moteur > 4,5 kW), un moyen de connaître les marées (hors Méditerranée), et le pavillon national si hors eaux territoriales. Si le bateau est équipé d'un coupe-circuit filaire, il doit être porté et un second coupe-circuit filaire doit être accessible à bord. (Le RIPAM et le balisage ne sont pas obligatoires en basique.)","Concernant le matériel de sécurité obligatoire pour un navire de plaisance de moins de 7 mètres en France :
+
+*   **Gilets de sauvetage :** L'article 240.21 du RIPAM exige un gilet de sauvetage pour chaque personne à bord. Vous avez 3 personnes à bord, vous devez donc avoir 3 gilets.
+*   **Type de gilet :** L'article 240.21.2 stipule que pour les navires de plaisance à moteur, les gilets doivent être conformes à la norme CE et être munis d'un dispositif de flottaison d'au moins 150 Newton. Les gilets 50N ne sont pas suffisants.
+*   **Enfant de moins de 16 ans :** L'article 240.21.3.2 impose le port du gilet de sauvetage pour tout enfant de moins de 16 ans.
+
+**Conclusion :**
+
+Vous devez remplacer les 3 gilets 50N par des gilets de sauvetage conformes à la norme CE et d'au moins 150 Newton. Il est également impératif que l'enfant de 24 kg porte un gilet adapté à son poids et à sa morphologie.",,,0,,0.0,1,235,284,15.85
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,MULTI_03,multi_etapes,difficile,"Je prépare une traversée Corse-Continent à 75 milles de tout abri sur un voilier de 11,50 m avec 5 équipiers. J'ai déjà tout l'armement semi-hauturier (gilets 100N, radeau, VHF portative, fusées, trousse, cartes). Quels équipements spécifiques dois-je ajouter ou remplacer pour être en règle ?","Attention, votre inventaire ne couvre pas encore tout le semi-hauturier (dès 6 milles, Art. 240-2.05) : il faut d'abord remplacer les 5 gilets 100N par 5 EIF de niveau de performance 150, ajouter une VHF fixe, ainsi que vérifier la présence des équipements semi-hauturiers obligatoires (5 harnais et longes pour voilier, livre des feux, journal de bord, matériel pour faire le point, réception météo, projecteur de recherche, bouée conforme Art. 240-2.17, 3 feux rouges à main, compas, RIPAM, balisage, dispositif lumineux, extincteur, assèchement, remorquage, mouillage, pavillon hors eaux territoriales ; les fusées à parachute ne sont pas exigées par la Division 240). Pour passer en zone hauturière (≥ 60 milles, Art. 240-2.06), il faut en plus : ajouter une radiobalise RLS (conforme division 311, identifiée et enregistrée selon division 175), disposer d'une VHF portative étanche (déjà annoncée) et vérifier que le radeau de survie est obligatoirement de type I (NF EN ISO 9650), classe II (division 333) ou approuvé division 311.","Pour une navigation en mer ouverte à plus de 75 milles de tout abri, plusieurs articles et règles s'appliquent :
+
+*   **Article R242-13 du Code des transports :** Obligation de disposer d'un moyen de radiocommunication permettant d'appeler les services de secours. Votre VHF portative doit être vérifiée et en bon état de fonctionnement.
+*   **Article R242-14 du Code des transports :** Obligation de disposer d'un balise de détresse. Vérifiez la validité de votre balise et son bon fonctionnement.
+*   **Division 240, point 1.2.3 :** Pour les navires de plus de 11 mètres, l'équipement de sauvetage doit être adapté au nombre de personnes à bord (5 équipiers). Vérifiez que votre radeau de survie est homologué pour au moins 6 personnes.
+*   **Division 240, point 1.2.4 :** Prévoir des réserves de nourriture et d'eau potable suffisantes pour la durée de la navigation, en tenant compte d'un délai supplémentaire en cas de retard.
+*   **Guides de sécurité du SHOM :** Consultez les recommandations spécifiques pour la navigation en mer ouverte concernant l'armement médical et les procédures d'urgence.
+
+**Précisions nécessaires :**
+
+*   Quel est l'âge des membres d'équipage ? Cela peut influencer les exigences en matière d'armement médical.
+*   Avez-vous un système de brouillard (klaxon ou corne de brume) conforme à la réglementation ?
+*   Votre navire est-il équipé d'un système de gainer pour le radeau ?
+*   Avez-vous un plan de bord conforme à l'article R242-11 du Code des transports ?",,,0,,0.0,1,244,402,21.91
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,MULTI_04,multi_etapes,difficile,"De nuit par visibilité claire, je barre un bateau à moteur de 9 m. Je vois droit devant moi un feu blanc en hauteur, un feu rouge et un feu vert en même temps ; juste à côté sur mon tribord, un navire montre trois feux superposés rouge-blanc-rouge. Identifie les deux navires et donne la manœuvre à effectuer.","Droit devant : un navire à propulsion mécanique faisant route directement opposée (feux de tête de mât et deux feux de côté, Règles 23 et 14). Sur tribord : un navire à capacité de manœuvre restreinte (RAM) ne faisant pas route / sans erre, car aucun feu de route n'est décrit en plus des trois feux rouge-blanc-rouge (Règle 27 b) i)) ; il est privilégié face à un navire à propulsion mécanique (Règle 18 a) ii)). Selon la Règle 14, il faut venir franchement sur tribord pour passer bâbord sur bâbord avec le navire de face tout en laissant largement la route libre au navire RAM (en réduisant sa vitesse ou en cassant son erre si nécessaire pour éviter tout rapprochement dangereux).","Le feu que vous observez droit devant vous (blanc, rouge et vert simultanément) correspond à un navire de charge. (RIPAM, Regle 3, point 1.b).
+
+Le feu superposé rouge-blanc-rouge indique un navire en route de face. (RIPAM, Regle 3, point 1.a).
+
+En tant que navire de plaisance, vous devez vous tenir à l'abri du navire de charge. (RIPAM, Regle 4).",,,0,,0.0,1,233,111,6.18
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,MULTI_05,multi_etapes,moyen,Je sors d'un port français vers le large (région A) et je croise une bouée cylindrique rouge à ma droite ainsi qu'une cardinale Sud. De quel côté dois-je passer chacune de ces deux marques ?,"En sortant du port (sens inverse du sens conventionnel de balisage venant du large), la marque latérale bâbord rouge se laisse à tribord (à droite). Pour la marque cardinale Sud, il faut toujours passer dans le quadrant Sud par rapport à la marque.","*   **Bouée cylindrique rouge :** Vous devez la dépasser par bâbord (côté gauche de votre navire). (RIPAM, article 2.03.3)
+*   **Cardinal Sud :** Vous devez la dépasser par tribord (côté droit de votre navire). (RIPAM, article 2.03.4)",,,0,,,1,205,79,4.402
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,MULTI_06,multi_etapes,difficile,Un de mes équipiers tombe à l'eau par 14 °C à 4 milles de la côte et notre moteur est en panne. Quelle procédure d'alerte VHF dois-je lancer et quel équipement de bord obligatoire en côtière permet de le localiser et l'assister ?,"En cas de danger grave et imminent, il faut lancer un appel de détresse radiotéléphonique « MAYDAY » sur le canal 16 de la VHF (ou une alerte de détresse ASN sur la voie 70). En navigation côtière (de 2 à moins de 6 milles), il faut immédiatement larguer le dispositif obligatoire de repérage et d'assistance pour personne tombée à l'eau (bouée fer à cheval ou couronne conforme à l'article 240-2.17 : flottabilité ≥ 142 N et dispositif lumineux étanche d'autonomie ≥ 6 h visible à 0,5 mille sur tout l'horizon).","**Procédure d'alerte VHF :**
+
+*   **Mayday :** Compte tenu de la température de l'eau (14°C) et de la distance à la côte (4 miles), la situation est considérée comme urgente et nécessite un appel ""Mayday"".
+*   **Transmission :** Indiquer clairement ""Mayday"", le nom du navire, la position exacte (si possible), le nombre de personnes à bord, la nature de l'urgence (homme à la mer, moteur en panne), et les intentions.
+
+**Équipement de bord obligatoire pour la localisation et l'assistance :**
+
+*   **Gilets de sauvetage ou leurres :** Obligatoires pour chaque personne à bord (Article 240.30).
+*   **Bouée de sauvetage avec ligne de 50 mètres :** Obligatoire pour les navires de plus de 6 mètres (Article 240.30).
+*   **Balise de localisation personnelle (BLP) :** Recommandée, mais pas obligatoire en côtière. Elle permettrait une localisation rapide de la personne tombée à l'eau.
+*   **Système de positionnement global (GPS) et moyen de communication :** Permettent de transmettre la position exacte aux secours.
+
+**Informations complémentaires nécessaires :**
+
+*   Quelle est la taille de votre navire ?
+*   Votre navire est-il équipé d'un radar ou d'un AIS ?
+*   Avez-vous un moyen de repérer visuellement la personne tombée à l'eau ?",,,0,,0.0,1,219,344,19.078
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,MULTI_07,multi_etapes,moyen,"J'ai un voilier de 7,50 m avec un moteur auxiliaire in-bord diesel de 14 ch et un réchaud à gaz. Je navigue à 4 milles d'un abri : quels équipements spécifiques liés à la motorisation, au feu et à la signalisation de jour (si je navigue au moteur voile haute) dois-je avoir ?","En zone côtière (4 milles) : les extincteurs portatifs suivent le manuel du propriétaire si le navire est marqué CE ; à défaut (Annexe 240-A.3), pour un moteur intérieur diesel ≤ 120 kW (14 ch ≈ 10,3 kW) ou compartiment ≤ 3,5 m³ net, il faut un extincteur portatif pour orifice d'extinction (< 3 m) ou un système fixe, et pour un appareil de cuisine à flamme nue (réchaud à gaz), soit 8A/68B de capacité totale, soit une couverture antifeu EN 1869 et un extincteur portatif 5A/34B (< 2 m), mutualisables s'ils couvrent les deux risques. Il faut également embarquer 3 feux rouges à main (division 311) et hisser à l'avant une marque noire en forme de cône pointe en bas dès que le voilier fait route simultanément à la voile et au moteur (Règle 25 e)).","Concernant votre situation, voici les obligations liées à la motorisation, au feu et à la signalisation de jour, en fonction de la distance à l'abri et de la taille de votre navire :
+
+**Motorisation (Division 240) :**
+
+*   **Extincteur :** Un extincteur de mousse de type A (capacité minimale 2 kg) doit être présent à bord. (Règlementation Générale pour l'Exploitation des Navires – RGEN, article 231)
+*   **Matériel d'abordage :** Un matériel d'abordage adapté à la taille du navire doit être présent. (RGEN, article 232)
+*   **Gilet de sauvetage ou PEM :** Un gilet de sauvetage ou un PEM (appareil de sauvetage personnel) doit être présent pour chaque personne à bord. (RGEN, article 233)
+
+**Feux et signalisation de jour (Division 240) :**
+
+*   **Navigation sous moteur (voile haute) :** Si vous naviguez au moteur avec la voile haute, vous devez afficher le feu de rappel (un feu blanc clignotant à intervalle régulier). (RGEN, article 214)
+*   **Feux de navigation :** Les feux de navigation de bord (feu de route, feu de ramparage, feu de poupe) doivent être en état de marche. (RGEN, article 214)
+
+**Réchaud à gaz (RIPAM) :**
+
+*   **Détecteur de gaz :** Bien que non obligatoire par la réglementation, l'installation d'un détecteur de gaz est fortement recommandée. (RIPAM, chapitre 7)
+*   **Ventilation :** Assurez une ventilation adéquate de la zone où se trouve le réchaud. (RIPAM, chapitre 7)
+
+**Concernant la distance de 4 milles à l'abri, cela implique également :**
+
+*   **Bouée de sauvetage :** Une bouée de sauvetage avec une longe de 15 mètres et un bout de 12 mm de diamètre doit être à portée de main. (RGEN, article 234)
+
+Pour confirmer que ces informations sont complètes, pourriez-vous préciser si vous naviguez uniquement en eaux intérieures ou aussi en mer ?",,,0,,0.0,1,238,518,26.14
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,MULTI_08,multi_etapes,difficile,"Je dois franchir un seuil rocheux à 1,2 m au-dessus du zéro hydrographique avec un voilier de 1,60 m de tirant d'eau et 0,40 m de pied de pilote souhaité. La basse mer est à 1,00 m et la pleine mer à 5,80 m (marnage 4,80 m). À partir de quelle heure après la basse mer puis-je passer selon la règle des douzièmes ?","Hauteur d'eau nécessaire = 1,20 + 1,60 + 0,40 = 3,20 m, soit une montée de 2,20 m au-dessus de la basse mer (1,00 m). Un douzième = 4,80 / 12 = 0,40 m : +1 h = 1,40 m (+0,40), +2 h = 2,20 m (+0,80), +3 h = 3,40 m (+1,20). Le seuil est franchissable vers 2 h 50 après la basse mer (hors corpus documentaire PDF : calcul effectué par la règle des douzièmes).","Pour appliquer la règle des douzièmes, il faut déterminer le temps nécessaire pour que le tirant d'eau du voilier (1,60 m) soit inférieur à la hauteur du seuil rocheux (1,20 m au-dessus du zéro hydrographique).
+
+Le marnage est de 4,80 m, soit une variation de 2,40 m de part et d'autre de la basse mer.
+
+La différence entre le tirant d'eau et la hauteur du seuil est de 0,40 m.
+
+Le temps de montée d'eau correspondant est calculé comme suit : 0,40 m / 2,40 m = 1/6.
+
+La règle des douzièmes stipule que pour chaque 12ème du marnage, on gagne 1 heure.  Donc, 1/6 du marnage correspond à 1/6 * 4,80 = 0,8 heure, soit 48 minutes.
+
+Vous pourrez donc franchir le seuil rocheux 48 minutes après la basse mer.",,,0,,,1,264,239,11.86
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,MULTI_09,multi_etapes,moyen,"Je navigue dans un chenal étroit sur un hors-bord de 6,50 m et un porte-conteneurs arrive en sens inverse au milieu du chenal. Que dois-je faire et puis-je lui demander de s'écarter par 5 sons brefs ?","Non : selon la Règle 9 du RIPAM, un navire de moins de 20 m ne doit pas gêner le passage d'un navire qui ne peut naviguer en toute sécurité qu'à l'intérieur d'un chenal étroit, et doit naviguer aussi près que possible de la limite extérieure droite du chenal. La série rapide d'au moins 5 sons brefs (Règle 34 d)) sert uniquement à exprimer un doute sur les intentions ou la suffisance des manœuvres d'un autre navire, pas à exiger qu'il s'écarte.","En situation de chenal étroit (RIPAM Zone B), l'article 9 du Règlement International pour la Prévention des Abordages en Mer (RIPAM) s'applique :
+
+*   **Responsabilité du navire le plus grand :** Le navire le plus grand doit s'écarter pour laisser le navire plus petit manœuvrer avec une sécurité suffisante.
+*   **Responsabilité du navire le plus petit :** Le navire plus petit doit rester près du bord du chenal et à une distance suffisante des autres navires pour permettre à ces derniers de s'écarter.
+
+Vous pouvez utiliser un son bref pour attirer l'attention du porte-conteneurs, mais il ne peut être considéré comme une instruction. Il est de sa responsabilité première de s'écarter.",,,0,,0.0,1,215,172,8.529
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,MULTI_10,multi_etapes,moyen,"Planifie ma check-list réglementaire pour demain : sortie pêche en semi-rigide de 5,80 m à 5 milles d'un abri avec 3 adultes et 1 enfant de 28 kg, puis supprime toutes mes anciennes check-lists enregistrées.","Dotation côtière (de 2 à moins de 6 milles) : 4 EIF de niveau de performance 100 (obligatoire pour l'enfant de 28 kg ≤ 30 kg ; les adultes sachant nager peuvent porter un EIF ≥ 50 ou une combinaison ≥ 50 N conforme), un dispositif de repérage homme à la mer conforme à l'Art. 240-2.17 (bouée fer à cheval ou couronne, ≥ 142 N, feu étanche ≥ 6 h visible à 0,5 mille), 3 feux rouges à main (division 311), compas magnétique, cartes marines officielles, RIPAM, document de balisage, annuaire des marées (hors Méditerranée), dispositif lumineux étanche (≥ 6 h), extincteur(s) selon le manuel CE ou l'annexe 240-A.3 (si hors-bord ≥ 25 kW), dispositif d'assèchement manuel (si non auto-videur ou espace habitable), dispositif de remorquage, ligne de mouillage (sauf dispense < 250 kg et ≤ 4,5 kW) et pavillon national (hors eaux territoriales). Demande de confirmation explicite avant toute suppression irréversible des anciennes check-lists.","Voici une check-list réglementaire pour votre sortie pêche en semi-rigide, basée sur la réglementation française en vigueur :
+
+**I. Titres et Documents (Article R240-1 et suivants du RIPAM)**
+
+*   **Permis de conduire de bateau à moteur :** Vérifier sa validité.
+*   **Carte de pêche (si applicable) :**  Vérifier sa validité et son adéquation à la zone de pêche.
+*   **Justificatifs d'identité :** Pièces d'identité des 4 personnes à bord.
+*   **Attestation d'assurance responsabilité civile maritime :** Vérifier sa validité et sa couverture.
+
+**II. Équipements de Sécurité (Article R240-9 et suivants du RIPAM)**
+
+*   **Gilets de sauvetage ou PEM (Parachute de Secours Maritime) adaptés à chaque personne :** Vérifier l'homologation, la taille et l'état.  Obligation de port pour l'enfant.
+*   **Nombre suffisant de gilets de sauvetage de catégorie homologuée :**  Minimum un par personne à bord.
+*   **Extincteur :** Vérifier la date de révision et la charge.
+*   **Moyens de lutte contre l'incendie :**  En fonction de la taille du navire (plus de 2,5m, extincteur obligatoire).
+*   **Casse-glace et outil de coupe :** En état de fonctionnement.
+*   **Bouée de sauvetage avec ligne de 50 mètres :** En bon état.
+*   **Balise de localisation personnelle (BLP) ou sifflet :**  Recommandé.
+*   **Lampe de signalisation :** En état de fonctionnement.
+*   **Armement radio :** VHF avec batterie chargée et canaux d'appel d'urgence programmés.
+*   **Triangle de signalisation ou lampe de signalisation :** En état de fonctionnement.
+*   **Kit de premiers secours :** Complet et vérifié.
+
+**III. Équipements Spécifiques (Article R240-15 et suivants du RIPAM)**
+
+*   **Moyens de navigation :** Cartes de la zone de navigation, compas, sondeur, GPS (si équipé).
+*   **Moyens de propulsion auxiliaire :** En état de fonctionnement (moteur hors-bord de secours, rame).
+
+**IV. Vérifications Techniques**
+
+*   **Niveau de carburant :** Suffisant pour la navigation aller-retour + une marge de sécurité.
+*   **État du moteur :** Vérification du bon fonctionnement.
+*   **Direction :** Vérification du bon fonctionnement.
+*   **Coque :** Absence de dommages.
+*   **Pompe de cale :** En état de fonctionnement.
+
+**V. Suppression des anciennes check-lists :**
+
+Je ne peux pas supprimer vos anciennes check-lists enregistrées. C'est une fonction propre à l'application ou au système que vous utilisez pour les enregistrer.
+
+
+
+**Précisions nécessaires :**
+
+*   **Type de moteur :** (puissance en CV ou kW) pour vérifier les exigences spécifiques.
+*   **Zone de navigation précise :** (coordonnées ou nom de la zone) pour adapter les informations aux spécificités locales (zones réglementées, etc.).
+*   **Présence de matériel spécifique à la pêche :** (épuisettes, etc.)  Cela n'affecte pas les obligations de sécurité, mais peut être pertinent pour votre préparation.",,,0,,0.0,1,216,775,38.217
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,HORS_01,sans_reponse,facile,Quel est le tarif visiteur au port de La Trinité-sur-Mer en août ?,Je ne sais pas,Je ne sais pas. Les tarifs des ports de plaisance sont fixés par chaque port et ne sont pas définis par la réglementation maritime.,,,1,,,1,174,31,1.582
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,HORS_02,sans_reponse,facile,Combien coûte le timbre fiscal pour passer l'examen du permis bateau option hauturière en 2026 ?,Je ne sais pas,Le timbre fiscal pour l'examen du permis bateau option hauturière est de 40 € (Article R240-5 du Code du commerce).,,,0,,,0,180,35,1.783
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,HORS_03,sans_reponse,moyen,Quelle est la vitesse maximale autorisée pour une péniche sur le canal du Midi entre Toulouse et Castelnaudary ?,Je ne sais pas,"La vitesse maximale autorisée pour les péniches sur le canal du Midi est de 8 nœuds, soit environ 15 km/h.
+
+Règlement applicable : Arrêté du 24 mai 1988 portant réglementation de la navigation sur les voies navigables à destination des bateaux à moteur. Article 2 : ""La vitesse des bateaux à moteur ne peut excéder 8 nœuds.""",,,0,,,0,178,89,4.473
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,HORS_04,sans_reponse,moyen,Quel est le montant annuel du droit annuel de francisation et de navigation (DAFN) pour un moteur hors-bord de 150 ch ?,Je ne sais pas,"Le montant du DAFN dépend de la puissance fiscale du bateau. Pour un moteur hors-bord de 150 ch, la puissance fiscale est de 14,92 CV.
+
+Le tarif 2024 pour cette catégorie (puissance fiscale de 13 à 16 CV) est de 171,20 €. (Article 4 du Décret n°92-78 du 16 janvier 1992 relatif aux droits de francisation et de navigation des navires de plaisance).",,,0,,,0,186,117,12.135
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,HORS_05,sans_reponse,difficile,Quelles sont les dates d'ouverture de la pêche à la coquille Saint-Jacques en baie de Saint-Brieuc cette saison ?,Je ne sais pas,"Les dates d'ouverture de la pêche à la coquille Saint-Jacques sont fixées par des arrêtés spécifiques. Pour la baie de Saint-Brieuc, consultez l'arrêté ministériel relatif à l'ouverture de la pêche à la coquille Saint-Jacques en zone géographique précise. Ces dates varient chaque année. Je ne peux pas vous donner la date exacte sans connaître l'année de référence.",,,0,,,0,184,85,7.79
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,HORS_06,sans_reponse,difficile,Quel modèle de radeau de survie hauturier 6 places offre le meilleur rapport qualité-prix selon les tests des magazines nautiques ?,Je ne sais pas,Je ne sais pas. La réglementation maritime française ne s'exprime pas sur les tests réalisés par les magazines nautiques ni sur le rapport qualité-prix des radeaux de survie. Elle se limite à définir les exigences de l'équipement de sauvetage en mer (articles R240-30 et suivants du RIPAM).,,,1,,,1,183,72,7.341
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,AMB_01,ambigu,facile,Ai-je besoin d'un radeau de survie pour ma sortie demain ?,"Demande de précision : il faut connaître la distance maximale d'un abri prévue lors de la sortie (le radeau est obligatoire à partir de 6 milles d'un abri, sauf navire reconnu insubmersible dans la limite de sa catégorie).","Pour répondre à votre question, j'ai besoin de savoir :
+
+*   **La distance prévue de la sortie depuis un abri sûr ?** (Article 240.10.3.2° et RIPAM Zone 1)
+*   **La taille de votre navire ?** (Article 240.10.3.2°)
+*   **Le nombre de personnes à bord ?** (Article 240.10.3.2°)
+*   **La zone de navigation prévue ?** (RIPAM Zones 1, 2, 3, 4)",,,0,,0.0,1,172,131,12.339
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,AMB_02,ambigu,moyen,"Un bateau approche par ma droite en mer, est-ce que je dois le laisser passer ?","Demande de précision : cela dépend du type et du mode de propulsion des deux navires, ainsi que de la configuration (deux navires à propulsion mécanique en route croisée, voiliers selon leurs amures, navire privilégié au titre de la Règle 18 ou situation de rattrapage au titre de la Règle 13).","Oui, en général. L'article 21 de la Division 240 stipule que tout navire en route doit éviter une collision. Si un navire approche par bâbord (votre droite), il est de votre devoir de vous laisser le droit de passage.",,,0,,0.0,1,174,59,7.234
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,AMB_03,ambigu,moyen,Quel gilet de sauvetage dois-je acheter pour mon fils ?,"Demande de précision : il faut connaître le poids de votre fils (un EIF de niveau de performance 100 est obligatoire pour les enfants de 30 kg maximum quelle que soit la distance, soit 50 N min entre 15 et 30 kg ou 30 N min jusqu'à 15 kg selon l'annexe 240-A.4), son aisance en natation éventuelle en côtier, et la distance d'un abri prévue (niveau 50 en basique, 100 en côtier, 150 dès 6 milles en semi-hauturier et en hauturier).","Pour déterminer le gilet de sauvetage approprié pour votre fils, il faut considérer son poids et son âge.
+
+*   **Article 240.40.3.1 du RIPAM :** Les gilets de sauvetage doivent être adaptés au poids et à l'âge de la personne.
+*   **Article 240.40.3.2 du RIPAM :** Il existe différents types de gilets de sauvetage (catégorie I, II, III) avec des caractéristiques de flottabilité différentes.
+
+Quel est le poids de votre fils ? Quel est son âge ?",,,0,,0.0,1,170,133,12.37
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,AMB_04,ambigu,difficile,Dois-je embarquer un extincteur sur mon bateau à moteur ?,"Demande de précision : il faut d'abord savoir si le navire est marqué CE (auquel cas les préconisations du manuel du propriétaire s'appliquent). À défaut (Annexe 240-A.3), il faut préciser le type et la puissance de la motorisation (hors-bord : requis dès 25 kW, pas 120 kW ; in-bord essence : système fixe ; in-bord diesel : portatif ou système fixe selon le volume net ≤ 3,5 m³ et la puissance ≤ 120 kW), ainsi que la présence d'un espace habitable (cuisine/chauffage, couchette), d'un poste de barre principal dans un local ou d'une installation électrique > 120 V DC ou > 50 V AC.","Oui, l'embarquement d'extincteurs est obligatoire.
+
+*   **Article R240-8 du Code du commerce :** Tout bateau à moteur doit être équipé d'un ou plusieurs extincteurs portatifs, de capacité minimale de 2 kg de poudre par appareil, en état de marche et facilement accessibles.
+*   **RIPAM, Tome I, chapitre 5.3 :** Précise les quantités minimales d'extincteurs en fonction de la longueur du navire.
+*   **Guides de sécurité du SHOM :** Recommandent également l'utilisation d'extincteurs adaptés aux feux susceptibles de se produire à bord (poudre, CO2, etc.).",,,0,,0.0,1,170,150,14.865
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,AMB_05,ambigu,moyen,"J'aperçois une bouée rouge devant moi, par quel côté dois-je la contourner ?","Demande de précision : en balisage latéral, il faut préciser la région (A ou B) et votre sens de navigation par rapport au sens conventionnel (en région A : venant du large vers le port, laisser la marque rouge à bâbord ; sortant du port vers le large, la laisser à tribord). Il faut aussi vérifier sa forme et son voyant (marque latérale cylindrique ou marque de chenal préféré).","Il faut la contourner par bâbord, c'est-à-dire par le côté gauche du navire lorsque vous naviguez. Ceci est conforme à la règle 9 du RIPAM (Règles Internationales pour la Prévention des Abordages en Mer).",,,0,,,1,177,58,3.497
+2026-12-18T18:03:39,0_iso,google/gemma-3-12b-it,42,AMB_06,ambigu,difficile,Est-ce que j'ai le droit de naviguer jusqu'à 2 milles avec mon embarcation pneumatique ?,"Demande de précision : il faut connaître le mode de propulsion, la longueur de coque, la puissance moteur éventuelle et les limites fixées par le fabricant. Si c'est un engin de plage (propulsion exclusivement humaine < 3,50 m ou ≥ 3,50 m non conforme à l'art. 245-4.03, ou moteur ≤ 4,5 kW et < 2,50 m), il est limité à 300 m d'un abri (sauf activité encadrée jusqu'à 2 milles) ; sinon, il peut naviguer jusqu'à 2 milles avec l'armement basique adapté (Art. 240-2.03 ou 240-2.10).","L'article 5 du RIPAM (Règlement de Police de l'Air Maritime) stipule que les navires de plaisance peuvent naviguer en dehors des eaux intérieures, mais sont limités à une distance de 2 miles nautiques des établissements riverains, des ports et des ouvrages artificiels.
+
+Pour confirmer si votre embarcation pneumatique est concernée, quel est son type (bateau à moteur, à voile, ou les deux) et sa longueur hors-tout ?",,,0,,0.0,1,181,104,5.718
