@@ -1,0 +1,2 @@
+﻿transition,metrique,n_communs,ameliores,degrades,net,ok_both,ko_both,selection,ids_degrades
+niveau 0 -> niveau 1,exactitude,50,18,0,18,4,28,essai=1 vs essai=1,

@@ -1,0 +1,9 @@
+﻿niveau,type_cas,n_cas,n_lignes,exact_kw_%,recall@k_%,abst_ok_%,judge_verdict_%,tache_reussie_%,pass^3_%
+niveau 0,ambigu,6,6,0.0,,100.0,,,
+niveau 0,documentaire,27,27,7.4,,100.0,,,
+niveau 0,multi_etapes,10,10,0.0,,100.0,,,
+niveau 0,sans_reponse,7,7,28.6,,28.6,,,
+niveau 1,ambigu,6,6,33.3,87.5,83.3,100.0,,
+niveau 1,documentaire,27,27,44.4,70.4,96.3,59.3,,
+niveau 1,multi_etapes,10,10,10.0,76.9,90.0,30.0,,
+niveau 1,sans_reponse,7,7,100.0,,100.0,100.0,,
