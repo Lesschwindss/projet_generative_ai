@@ -82,7 +82,7 @@ Accès au modèle : `google/gemma-3-12b-it` est un dépôt protégé. Il faut ac
 
 1. **N0** : `notebooks/niveau_0_llm_seul_V2.ipynb` (écrit `resultat/results_niveau_0_v2.csv`).
 2. **N1** : `notebooks/niveau_1_rag_V2.ipynb` (écrit `resultat/results_niveau_1_v3.csv`). Les N2 et N3 lisent ce fichier pour la comparaison ; le dépôt contient actuellement `results_niveau_1_v2.csv`, à renommer ou à regénérer avant de lancer N2 ou N3.
-3. **N2** et **N3** : sur Colab GPU (voir ci-dessous).
+3. **N2** et **N3** : sur Colab GPU, ou en local si une carte CUDA est disponible (voir ci-dessous).
 4. **`merge_result.ipynb`** : fusion des CSV et calcul des métriques.
 
 ### Pourquoi N2 et N3 sont dupliqués pour Colab
@@ -93,6 +93,13 @@ Colab ne permet pas d'avoir plusieurs notebooks dans un même environnement d'ex
 - `RESULTS_PATH` est redéfini après la copie des cellules du N1, pour ne pas écraser les résultats du N1.
 
 Le N3 est une copie du N2 avec l'autocorrection activée (`USE_SELF_CHECK = True`) ; il écrit `resultat/results_niveau_3.csv`. Les deux notebooks sont donc identiques à l'exception de ce drapeau et du nom de leur fichier de sortie. Les modifications doivent être reportées dans les deux en cas de correction commune.
+
+### Exécution locale (GPU CUDA)
+
+Si la machine dispose d'une carte graphique NVIDIA compatible CUDA (assez de mémoire pour Gemma 12B en 4 bits), les notebooks N2 et N3 peuvent tourner en local : il n'est pas nécessaire de passer par Colab. La duplication décrite ci-dessus ne concerne que l'environnement Colab.
+
+- Les chemins des notebooks N2 et N3 sont relatifs à la racine du projet. Il faut donc que le répertoire de travail du noyau soit la racine (ouvrir le notebook depuis la racine, ou adapter les chemins en local) ; sinon `ressources/` et `resultat/` ne sont pas trouvés depuis `notebooks/`.
+- Les étapes sont les mêmes que sur Colab : accès Hugging Face, puis exécution des cellules dans l'ordre.
 
 Structure attendue sur Colab (à la racine) :
 
@@ -116,14 +123,18 @@ Les déclarations écrites par l'outil `enregistrer_declaration_sortie` sont enr
 
 Résultats agrégés dans [resultat/rapport_metrics/tableau_global.csv](resultat/rapport_metrics/tableau_global.csv).
 
-| Niveau | Exactitude (mots-clés) | Abstention hors corpus | Tokens moyens | Latence moyenne |
-|---|---|---|---|---|
-| 0 : LLM seul | 8 % | 28,6 % | 343 | 8,73 s |
-| 1 : RAG | 44 % | 100 % | 5 584 | 13,17 s |
+| Niveau | Exactitude (mots-clés) | Abstention hors corpus | Faux refus | Tâche réussie | Tokens moyens | Latence moyenne |
+|---|---|---|---|---|---|---|
+| 0 : LLM seul | 8 % | 28,6 % | 0/43 | — | 343 | 8,73 s |
+| 1 : RAG | 44 % | 100 % | 3/43 | — | 5 584 | 13,17 s |
+| 2 : Agent | 14 % | 85,7 % | 26/86 | 44 % | 1 213 | 37,86 s |
+| 3 : Agent + autocorrection | 14 % | 85,7 % | 13/43 | — | 1 213 | 38,89 s |
 
-Au niveau 1, le juge automatique donne un verdict favorable à 64 % des réponses (score moyen 0,814) et le Recall@K atteint 74,2 %.
-
-Les résultats des niveaux 2 et 3 sont en cours de vérification et ne sont pas repris ici.
+- Niveau 1 : le juge automatique donne un verdict favorable à 64 % des réponses (score moyen 0,814), et le Recall@K atteint 74,2 %.
+- Niveau 2 : jeu de 100 lignes (2 essais par cas). Le juge donne un verdict favorable à 44 % des réponses (score moyen 0,532), et 85,7 % des cas hors corpus sont refusés. Le taux de réussite de la tâche (bons outils, confirmation respectée) est de 44 %.
+- Niveau 3 : une seule passe par cas (50 lignes). Le juge donne le même verdict que le niveau 2 (44 %, score 0,532).
+- Pass^3 n'est pas renseigné pour N2 et N3 : il demande trois essais par cas, alors que N2 n'en a que deux.
+- Les colonnes de passages récupérés et de citations valides sont à 0 pour N2 et N3 ; elles sont à vérifier avant d'être commentées dans le rapport.
 
 ## Limites
 
@@ -132,4 +143,4 @@ Les résultats des niveaux 2 et 3 sont en cours de vérification et ne sont pas 
 - Juge automatique : le même modèle juge ses propres réponses.
 - Seuils de navigation (6 et 60 milles) : repris de la Division 240, à vérifier sur le texte source.
 - Colonnes d'outils (`outil_attendu`, `arguments_attendus`, `confirmation_attendue`) : à compléter pour les 10 cas multi-étapes.
-- Notebooks N2 et N3 : exécutés uniquement sur GPU CUDA ; non testés de bout en bout dans cette version.
+- Notebooks N2 et N3 : exécutés sur Colab GPU ; le N2 a deux essais par cas au lieu de trois, ce qui empêche le calcul de pass^3.
