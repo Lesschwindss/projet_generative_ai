@@ -1,2 +1,4 @@
 ﻿niveau,n_valides,accord_%,desaccords,kw=0_judge=1,kw=1_judge=0
 niveau 1,50,68.0,16,13,3
+niveau 2,100,66.0,34,32,2
+niveau 3,50,66.0,17,16,1

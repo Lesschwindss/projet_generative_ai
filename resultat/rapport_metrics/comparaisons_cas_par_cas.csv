@@ -1,2 +1,7 @@
 ﻿transition,metrique,n_communs,ameliores,degrades,net,ok_both,ko_both,selection,ids_degrades
 niveau 0 -> niveau 1,exactitude,50,18,0,18,4,28,essai=1 vs essai=1,
+niveau 1 -> niveau 2,exactitude,50,0,15,-15,7,28,essai=1 vs essai=1,"AMB_01, AMB_05, DOC_01, DOC_03, DOC_12, DOC_15, DOC_16, DOC_17, DOC_20, DOC_21..."
+niveau 1 -> niveau 2,judge_verdict,50,3,13,-10,19,15,essai=1 vs essai=1,"DOC_01, DOC_03, DOC_06, DOC_07, DOC_09, DOC_14, DOC_15, DOC_21, DOC_26, DOC_27..."
+niveau 2 -> niveau 3,exactitude,50,0,0,0,7,43,essai=1 vs essai=1,
+niveau 2 -> niveau 3,judge_verdict,50,0,0,0,22,28,essai=1 vs essai=1,
+niveau 0 -> niveau 3,exactitude,50,4,1,3,3,42,essai=1 vs essai=1,DOC_25

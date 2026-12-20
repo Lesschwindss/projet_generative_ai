@@ -1,3 +1,5 @@
 ﻿niveau,lignes,cas,essais/cas,exact_kw_%,exact_kw_hors_sr_%,judge_verdict_%,judge_score_moy,recall@k_%,passages_moy,cit_passage_%,cit_article_%,cit_fidele_%,abst_hors_corpus_%,faux_refus,tache_reussie_%,pass^3_%,pass@3_%,tokens_moy,latence_moy_s,latence_med_s,outils_moy,confirm_%,cout_total_eur,seeds,dates
 niveau 0,50,50,1,8.0,4.7,,,,,,5.4,,28.6,0/43,,,,343.0,8.73,6.9,,,,42,2026-12-18
 niveau 1,50,50,1,44.0,34.9,64.0,0.814,74.2,9.44,95.3,37.8,82.9,100.0,3/43,,,,5583.9,13.17,9.68,,,,42,2026-12-18
+niveau 2,100,50,2,14.0,2.3,44.0,0.532,0.0,0.0,0.0,8.1,0.0,85.7,26/86,44.0,,,1212.6,37.86,27.81,,,,42,2026-12-20
+niveau 3,50,50,1,14.0,2.3,44.0,0.532,0.0,0.0,0.0,8.1,0.0,85.7,13/43,,,,1212.6,38.89,28.61,,,,42,2026-12-20
